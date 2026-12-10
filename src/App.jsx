@@ -499,7 +499,7 @@ function TrophyCelebration({ onBack, onContinue }) {
           </button>
 
           <button className="primary-button" onClick={onContinue}>
-            Continue the Journey <ArrowRight size={16} />
+            Continue <ArrowRight size={16} />
           </button>
         </div>
       </div>
