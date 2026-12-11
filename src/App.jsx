@@ -328,8 +328,8 @@ function AppreciationMessage({ visitorName, onBack, onContinue }) {
           </p>
 
           <p>
-            Beyond the project, what matters most are the memories we created,
-            the lessons we learned, and the bond we built along the way.
+            Beyond the project, what matters most are the memories you created,
+            the lessons you learned, and the bond you built along the way.
             No matter where the next journey takes us, this chapter will
             always be worth remembering.
           </p>
@@ -348,7 +348,7 @@ function AppreciationMessage({ visitorName, onBack, onContinue }) {
         </article>
 
         <p className="appreciation-footer">
-          The memories may become moments in the past, but the impact stays with us.
+          The memories may become moments in the past, but the impact stays with you.
         </p>
 
         <div className="appreciation-buttons">
